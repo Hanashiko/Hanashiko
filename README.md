@@ -24,7 +24,6 @@ DevOps Engineer & Backend Developer with a sysadmin background. Interested in se
 | [`apimocker`](https://aur.archlinux.org/packages/apimocker) | Go | Mock backend via YAML config |
 | [`jwtk`](https://aur.archlinux.org/packages/jwtk) | Go | JWT tool for the terminal |
 | [`i3-bind`](https://aur.archlinux.org/packages/i3-bind) | Go | i3wm keybinding manager (Cobra) |
-| [`portchaos`](https://aur.archlinux.org/packages/portchaos) | Go | Random port opener |
 | [`routekit`](https://aur.archlinux.org/packages/routekit) | Python | ip route wrapper |
 | [`display-profiles`](https://aur.archlinux.org/packages/display-profiles) | Python | Display config manager |
 | [`sshtool`](https://aur.archlinux.org/packages/sshtool) | Python | SSH wrapper |
